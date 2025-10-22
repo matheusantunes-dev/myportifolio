@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matheus Antunes — Portfólio</title>
+  <meta name="description" content="Portfólio de Matheus Antunes. Projetos, experiência e contato.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner" role="navigation" aria-label="Primary">
+      <div class="brand">
+        <img src="assets/img/profile.jpg" alt="Foto de perfil de Matheus">
+        <div>
+          <div class="name">Matheus Reis</div>
+          <div id="role" class="role" aria-live="polite">Auxiliar Fiscal Contábil • Programador Front-End/ Full Stack</div>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="assets/cv.pdf" download id="cta-cv">Baixar CV</a>
+        <button class="btn primary" id="lang-btn" aria-label="Mudar idioma">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <h1 id="hero-title">Matheus Reis</h1>
+        <p class="lead" id="hero-lead">Desenvolvedor focado em soluções simples, seguras e eficientes. UX/UI, responsividade e código limpo.</p>
+        <div class="badges" id="about-badges">
+          <span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span>
+          <span class="badge">UX/UI</span><span class="badge">Acessibilidade</span><span class="badge">SEO</span>
+        </div>
+        <div style="margin-top:14px" class="link-row">
+          <a class="btn primary" href="#projects" id="cta-projects">Ver Projetos</a>
+          <a class="btn" href="https://github.com/Matheuscomputerbeat" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/matheus-antunes-reis-0b0a13267/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div style="margin-top:12px" class="notice">
+          <strong>Nota:</strong> este site é 100% HTML, CSS e JS puros. Sem frameworks. <small class="code">Tabs acessíveis • i18n PT/EN • Responsivo</small>
+        </div>
+      </div>
+      <div class="card photo">
+        <img src="assets/img/profile.jpg" alt="Retrato de Matheus">
+      </div>
+    </section>
+
+    <section aria-label="Seções" style="margin-top:10px">
+      <div class="nav-tabs" role="tablist" aria-label="Abas do portfólio">
+        <button class="tab" role="tab" id="tab-about" aria-controls="panel-about" aria-selected="true">Sobre</button>
+        <button class="tab" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false">Projetos</button>
+        <button class="tab" role="tab" id="tab-experience" aria-controls="panel-experience" aria-selected="false">Experiência</button>
+        <button class="tab" role="tab" id="tab-contact" aria-controls="panel-contact" aria-selected="false">Contato</button>
+      </div>
+
+      <div class="tabpanels">
+        <div id="panel-about" class="tabpanel card active" role="tabpanel" aria-labelledby="tab-about">
+          <p id="about-body">Trabalho com desenvolvimento web, automações e produtos que resolvem problemas reais. Trago uma visão prática de quem vive Contabilidade e Tecnologia.</p>
+        </div>
+
+        <div id="panel-projects" class="tabpanel card" role="tabpanel" aria-labelledby="tab-projects">
+          <h2 id="projects-header">Projetos em destaque</h2>
+          <div class="grid cols-3">
+            <article id="proj1" class="project">
+              <div class="title">PDBP — Programa de Bloqueio de Conteúdo Adulto</div>
+              <div class="desc">App em desenvolvimento para bloquear conteúdo adulto no dispositivo. Foco em segurança e controle parental.</div>
+              <div class="links">
+                <a class="btn" href="https://github.com/Matheuscomputerbeat/PDBP-PROGRAM" target="_blank" rel="noopener">Código</a>
+              </div>
+            </article>
+            <article id="proj2" class="project">
+              <div class="title">WhatsZ Link Converter</div>
+              <div class="desc">Converte números em links diretos para abrir conversa no WhatsApp.</div>
+              <div class="links">
+                <a class="btn" href="https://github.com/Matheuscomputerbeat/WHATSZLINKCONVERTER" target="_blank" rel="noopener">Código</a>
+                <a class="btn primary" href="https://numeroparalinkzap.netlify.app/" target="_blank" rel="noopener">Demo</a>
+              </div>
+            </article>
+            <article id="proj3" class="project">
+              <div class="title">Genius — Jogo de Memória</div>
+              <div class="desc">Implementação do clássico jogo Genius. Lógica simples e responsiva.</div>
+              <div class="links">
+                <a class="btn" href="https://github.com/Matheuscomputerbeat/GENIUS-SITE" target="_blank" rel="noopener">Código</a>
+                <a class="btn primary" href="https://geniusprofissional.netlify.app/" target="_blank" rel="noopener">Demo</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="panel-experience" class="tabpanel card" role="tabpanel" aria-labelledby="tab-experience">
+          <h2 id="exp-header">Perfil e detalhes</h2>
+          <div id="exp-list" class="grid cols-1">
+            <!-- Filled by JS via i18n -->
+          </div>
+        </div>
+
+        <div id="panel-contact" class="tabpanel card" role="tabpanel" aria-labelledby="tab-contact">
+          <h2 id="contact-header">Contato</h2>
+          <p id="contact-lead">Aberto a projetos e parcerias.</p>
+          <div class="link-row">
+            <a id="btn-email" class="btn primary"
+   href="https://wa.me/5538988064942?text=Ol%C3%A1!%20Gostaria%20de%20%20informa%C3%A7%C3%B5es%20sobre">
+  Enviar mensagem
+</a>
+
+            <a id="btn-github" class="btn" href="https://github.com/Matheuscomputerbeat" target="_blank" rel="noopener">GitHub</a>
+            <a id="btn-linkedin" class="btn" href="https://www.linkedin.com/in/matheus-antunes-reis-0b0a13267/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div id="footer">© 2025 Matheus Antunes. Todos os direitos reservados.</div>
+    </section>
+  </main>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
