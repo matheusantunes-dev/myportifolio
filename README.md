@@ -41,3 +41,45 @@ Escritório Contábil – Brasília de Minas, MG
 Atuação no setor contábil e administrativo de quatro empresas.
 Organização, análise e controle de documentos fiscais.
 Suporte a rotinas financeiras e administrativas.
+
+
+
+ENG:
+
+
+O ChatGPT disse:
+
+Who am I? Matheus Antunes
+
+Web Developer focused on Front-End with 3 years of hands-on experience in programming and automation.
+
+Proficient in HTML, CSS, JavaScript, Python, and Node.js, with a strong foundation in responsive UI and user experience (UX). Knowledgeable in MySQL and SQLite databases, with experience in projects involving process automation, API integration, and WhatsApp bot development. Currently deepening my expertise in back-end and system architecture, aiming to strengthen my role as a full-stack developer. Committed to effective, secure, and scalable deliverables, with a focus on continuous learning, technical growth, and solutions that deliver real value to the end user.
+
+Currently Employed: Yes
+Industry: Accounting, Administrative
+
+Full Stack Web Developer
+
+Freelancer / Self-employed – Brasília de Minas, MG
+📅 February 2024 – Present
+
+Development of projects using Python, Node.js, JavaScript, and TypeScript. Creation of WhatsApp bots for automatic affiliate link sharing, image messaging, and customer service automation. Implementation of large-scale automation routines for message delivery and client support. Use of SQL (MySQL/SQLite) for data manipulation and organization. Web development using HTML, CSS, JavaScript, Figma, and PHP.
+
+Bachelor’s in Information Systems
+UNINTER – Belo Horizonte, MG
+📅 February 2024 – Present
+
+Relevant Projects
+
+WhatsApp Bot with Node.js: Automated sending of links, images, and bulk messages.
+
+Customer Service Automation: Scripts for automatic replies across multiple channels.
+
+Integration Solutions: Automation routines to optimize corporate communication workflows.
+
+Accounting/Tax Assistant
+
+Accounting Office – Brasília de Minas, MG
+📅 February 2023 – Present
+
+Work in the accounting and administrative departments of four companies. Organization, analysis, and control of fiscal documents. Support for financial and administrative routines.
