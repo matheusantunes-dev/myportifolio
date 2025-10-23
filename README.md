@@ -1,4 +1,4 @@
-# Meu Portifólio (My Portifolio
+# Meu Portifólio (My Portifolio)
 Quem) sou eu?
 Matheus Antunes
 
