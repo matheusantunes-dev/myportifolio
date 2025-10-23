@@ -22,10 +22,9 @@
         </div>
       </div>
       <div class="actions">
-  <a class="btn" href="assets/cv.pdf" download id="cta-cv">Baixar CV</a>
-  <button class="btn primary" id="lang-btn" aria-label="Mudar idioma">EN</button>
-</div>
-
+        <a class="btn" href="assets/cv.pdf" download id="cta-cv">Baixar CV</a>
+        <button class="btn primary" id="lang-btn" aria-label="Mudar idioma">EN</button>
+      </div>
     </div>
   </header>
 
@@ -34,24 +33,19 @@
       <div class="card">
         <h1 id="hero-title">Matheus Reis</h1>
         <p class="lead" id="hero-lead">Desenvolvedor focado em soluções simples, seguras e eficientes. UX/UI, responsividade e código limpo.</p>
-        <div class="badges" id="about-badges">
-          <span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span>
-          <span class="badge">UX/UI</span><span class="badge">Acessibilidade</span><span class="badge">PHP</span>
-          <span class="badge">SQL</span><span class="badge">Figma</span><span class="badge">Node.js</span>
-          <span class="badge">UX/UI</span><span class="badge">Web</span><span class="badge">Python</span>
-          
-        </div>
+        <div class="badges" id="about-badges"></div>
+
         <div style="margin-top:14px" class="link-row">
-    
-          <a class="btn" href="https://github.com/Matheuscomputerbeat" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/matheus-antunes-reis-0b0a13267/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" id="btn-github" href="https://github.com/Matheuscomputerbeat" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" id="btn-linkedin" href="https://www.linkedin.com/in/matheus-antunes-reis-0b0a13267/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
-        
       </div>
+
       <div class="card photo">
         <img src="assets/img/profile.jpg" alt="Retrato de Matheus" data-nsfw-filter-status="sfw" style="visibility: visible;">
-
+      </div>
     </section>
+
     <section aria-label="Seções" style="margin-top:10px">
       <div class="nav-tabs" role="tablist" aria-label="Abas do portfólio">
         <button class="tab" role="tab" id="tab-about" aria-controls="panel-about" aria-selected="true">Sobre</button>
@@ -72,23 +66,23 @@
               <div class="title">PDBP — Programa de Bloqueio de Conteúdo Adulto</div>
               <div class="desc">App em desenvolvimento para bloquear conteúdo adulto no dispositivo. Foco em segurança e controle parental.</div>
               <div class="links">
-                <a class="btn" href="https://github.com/Matheuscomputerbeat/PDBP-PROGRAM" target="_blank" rel="noopener">Código</a>
+                <a class="btn link-code" href="https://github.com/Matheuscomputerbeat/PDBP-PROGRAM" target="_blank" rel="noopener">Código</a>
               </div>
             </article>
             <article id="proj2" class="project">
               <div class="title">WhatsZ Link Converter</div>
               <div class="desc">Converte números em links diretos para abrir conversa no WhatsApp.</div>
               <div class="links">
-                <a class="btn" href="https://github.com/Matheuscomputerbeat/WHATSZLINKCONVERTER" target="_blank" rel="noopener">Código</a>
-                <a class="btn primary" href="https://numeroparalinkzap.netlify.app/" target="_blank" rel="noopener">Demo</a>
+                <a class="btn link-code" href="https://github.com/Matheuscomputerbeat/WHATSZLINKCONVERTER" target="_blank" rel="noopener">Código</a>
+                <a class="btn primary link-demo" href="https://numeroparalinkzap.netlify.app/" target="_blank" rel="noopener">Demo</a>
               </div>
             </article>
             <article id="proj3" class="project">
               <div class="title">Genius — Jogo de Memória</div>
               <div class="desc">Implementação do clássico jogo Genius. Lógica simples e responsiva.</div>
               <div class="links">
-                <a class="btn" href="https://github.com/Matheuscomputerbeat/GENIUS-SITE" target="_blank" rel="noopener">Código</a>
-                <a class="btn primary" href="https://geniusprofissional.netlify.app/" target="_blank" rel="noopener">Demo</a>
+                <a class="btn link-code" href="https://github.com/Matheuscomputerbeat/GENIUS-SITE" target="_blank" rel="noopener">Código</a>
+                <a class="btn primary link-demo" href="https://geniusprofissional.netlify.app/" target="_blank" rel="noopener">Demo</a>
               </div>
             </article>
           </div>
@@ -101,9 +95,7 @@
 Proficiente em HTML, CSS, JavaScript, Python e Node.js, com sólida base em UI responsiva e experiência do usuário (UX). Conhecimentos em bancos de dados MySQL e SQLite, com atuação em projetos que envolveram automação de processos, integração com APIs e desenvolvimento de bots para WhatsApp.
 Atualmente, venho me aprofundando em back-end e arquitetura de sistemas, buscando fortalecer minha atuação como desenvolvedor full stack.
 Comprometido com entregas eficazes, seguras e escaláveis, com foco em aprendizado contínuo, evolução técnica e soluções que gerem valor real ao usuário final.</h3>
-          <div id="exp-list" class="grid cols-1">
-            <!-- Filled by JS via i18n -->
-          </div>
+          <div id="exp-list" class="grid cols-1"></div>
         </div>
 
         <div id="panel-contact" class="tabpanel card" role="tabpanel" aria-labelledby="tab-contact">
@@ -111,10 +103,9 @@ Comprometido com entregas eficazes, seguras e escaláveis, com foco em aprendiza
           <p id="contact-lead">Aberto a projetos e parcerias.</p>
           <div class="link-row">
             <a id="btn-email" class="btn primary"
-   href="https://wa.me/5538988064942?text=Ol%C3%A1!%20Gostaria%20de%20%20informa%C3%A7%C3%B5es%20sobre">
-  Enviar mensagem
-</a>
-
+               href="https://wa.me/5538988064942?text=Ol%C3%A1!%20Gostaria%20de%20%20informa%C3%A7%C3%B5es%20sobre">
+              Enviar mensagem
+            </a>
             <a id="btn-github" class="btn" href="https://github.com/Matheuscomputerbeat" target="_blank" rel="noopener">GitHub</a>
             <a id="btn-linkedin" class="btn" href="https://www.linkedin.com/in/matheus-antunes-reis-0b0a13267/" target="_blank" rel="noopener">LinkedIn</a>
           </div>
