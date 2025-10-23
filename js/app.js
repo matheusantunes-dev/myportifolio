@@ -81,7 +81,6 @@ function applyLang() {
   $("#role").textContent = t.role;
   $("#hero-title").textContent = t.heroTitle;
   $("#hero-lead").textContent = t.heroLead;
-  $("#cta-projects").textContent = t.ctaProjects;
   $("#cta-cv").textContent = t.ctaCV;
   $("#tab-about").textContent = t.tabAbout;
   $("#tab-projects").textContent = t.tabProjects;
