@@ -5,7 +5,7 @@ const $$ = (sel, ctx=document) => Array.from(ctx.querySelectorAll(sel));
 const i18n = {
   pt: {
     role: "Auxiliar Fiscal Contábil • Programador Front-End/ Full Stack",
-    heroTitle: "Matheus Antunes Reis",
+    heroTitle: "Matheus Reis",
     heroLead: "Desenvolvedor focado em soluções simples, seguras e eficientes. UX/UI, responsividade e código limpo.",
     ctaProjects: "Ver Projetos",
     ctaCV: "Baixar CV",
