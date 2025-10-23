@@ -1,5 +1,5 @@
-# Meu Portifólio # My Portifolio
-Quem sou eu?
+# Meu Portifólio (My Portifolio
+Quem) sou eu?
 Matheus Antunes
 
 Desenvolvedor Web com foco em Front-End e 3 anos de experiência prática em programação e automação.
