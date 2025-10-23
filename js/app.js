@@ -1,5 +1,5 @@
-/* Accessible Tabs + i18n toggle PT/EN */
-const $ = (sel, ctx=document) => ctx.querySelector(sel);
+/* Accessible Tabs + i18n toggle PT/EN — auto */
+const $  = (sel, ctx=document) => ctx.querySelector(sel);
 const $$ = (sel, ctx=document) => Array.from(ctx.querySelectorAll(sel));
 
 const i18n = {
@@ -13,7 +13,7 @@ const i18n = {
     tabProjects: "Projetos",
     tabExperience: "Experiência",
     tabContact: "Contato",
-    aboutBody: `Trabalho com desenvolvimento web, automações e produtos que resolvem problemas reais. Trago uma visão prática de quem vive Contabilidade e Tecnologia.`,
+    aboutBody: "Trabalho com desenvolvimento web, automações e produtos que resolvem problemas reais. Trago uma visão prática de quem vive Contabilidade e Tecnologia.",
     aboutBadges: ["HTML","CSS","JavaScript","UX/UI","Acessibilidade","SEO","Git/GitHub"],
     projHeader: "Projetos em destaque",
     proj1Title: "PDBP — Programa de Bloqueio de Conteúdo Adulto",
@@ -22,6 +22,8 @@ const i18n = {
     proj2Desc: "Converte números em links diretos para abrir conversa no WhatsApp.",
     proj3Title: "Genius — Jogo de Memória",
     proj3Desc: "Implementação do clássico jogo Genius. Lógica simples e responsiva.",
+    linkCode: "Código",
+    linkDemo: "Demo",
     expHeader: "Perfil e detalhes",
     expList: [
       ["Formação","Autodidata em desenvolvimento, com atuação em fiscal/contábil"],
@@ -35,6 +37,7 @@ const i18n = {
     contactBtnLinkedin: "LinkedIn",
     footer: "© " + new Date().getFullYear() + " Matheus Antunes. Todos os direitos reservados.",
     langBtn: "EN",
+    ariaLang: "Mudar idioma",
   },
   en: {
     role: "Accounting Assistant • Front-End/ Full Stack Developer",
@@ -46,7 +49,7 @@ const i18n = {
     tabProjects: "Projects",
     tabExperience: "Experience",
     tabContact: "Contact",
-    aboutBody: `I build web apps, automations, and products that solve real problems. I bring a practical view from both Accounting and Technology.`,
+    aboutBody: "I build web apps, automations, and products that solve real problems. I bring a practical view from both Accounting and Technology.",
     aboutBadges: ["HTML","CSS","JavaScript","UX/UI","Accessibility","SEO","Git/GitHub"],
     projHeader: "Featured projects",
     proj1Title: "PDBP — Adult Content Blocker",
@@ -55,6 +58,8 @@ const i18n = {
     proj2Desc: "Convert phone numbers into direct WhatsApp chat links.",
     proj3Title: "Genius — Memory Game",
     proj3Desc: "Classic Simon-like memory game. Simple and responsive.",
+    linkCode: "Code",
+    linkDemo: "Live demo",
     expHeader: "Profile and details",
     expList: [
       ["Education","Self-taught developer with accounting experience"],
@@ -68,24 +73,42 @@ const i18n = {
     contactBtnLinkedin: "LinkedIn",
     footer: "© " + new Date().getFullYear() + " Matheus Antunes. All rights reserved.",
     langBtn: "PT",
+    ariaLang: "Change language",
   }
 };
 
 const state = {
-  lang: localStorage.getItem("lang") || "pt"
+  lang: localStorage.getItem("lang")
+        || (navigator.language && navigator.language.startsWith("pt") ? "pt" : "en")
 };
+
+function renderBadges(list){
+  const c = $("#about-badges");
+  if (!c) return;
+  c.innerHTML = "";
+  list.forEach(txt => {
+    const b = document.createElement("span");
+    b.className = "badge";
+    b.textContent = txt;
+    c.appendChild(b);
+  });
+}
 
 function applyLang() {
   const t = i18n[state.lang];
   document.documentElement.lang = state.lang;
+
   $("#role").textContent = t.role;
   $("#hero-title").textContent = t.heroTitle;
   $("#hero-lead").textContent = t.heroLead;
+
   $("#cta-cv").textContent = t.ctaCV;
+
   $("#tab-about").textContent = t.tabAbout;
   $("#tab-projects").textContent = t.tabProjects;
   $("#tab-experience").textContent = t.tabExperience;
   $("#tab-contact").textContent = t.tabContact;
+
   $("#projects-header").textContent = t.projHeader;
   $("#proj1 .title").textContent = t.proj1Title;
   $("#proj1 .desc").textContent = t.proj1Desc;
@@ -93,7 +116,12 @@ function applyLang() {
   $("#proj2 .desc").textContent = t.proj2Desc;
   $("#proj3 .title").textContent = t.proj3Title;
   $("#proj3 .desc").textContent = t.proj3Desc;
+
+  $$(".link-code").forEach(a => a.textContent = t.linkCode);
+  $$(".link-demo").forEach(a => a.textContent = t.linkDemo);
+
   $("#exp-header").textContent = t.expHeader;
+
   const expList = $("#exp-list");
   expList.innerHTML = "";
   t.expList.forEach(([k,v]) => {
@@ -102,12 +130,20 @@ function applyLang() {
     row.innerHTML = `<div class="k">${k}</div><div class="v">${v}</div>`;
     expList.appendChild(row);
   });
+
+  $("#about-body").textContent = t.aboutBody;
+  renderBadges(t.aboutBadges);
+
   $("#contact-header").textContent = t.contactHeader;
   $("#contact-lead").textContent = t.contactLead;
   $("#btn-email").textContent = t.contactBtnEmail;
   $("#btn-github").textContent = t.contactBtnGithub;
   $("#btn-linkedin").textContent = t.contactBtnLinkedin;
-  $("#lang-btn").textContent = t.langBtn;
+
+  const langBtn = $("#lang-btn");
+  langBtn.textContent = t.langBtn;
+  langBtn.setAttribute("aria-label", t.ariaLang);
+
   $("#footer").textContent = t.footer;
 }
 
@@ -129,9 +165,7 @@ function setupTabs(){
       $("#"+id).classList.add("active");
     });
   });
-  // default
-  const defaultTab = $("#tab-about");
-  defaultTab.click();
+  $("#tab-about").click();
 }
 
 document.addEventListener("DOMContentLoaded", () => {
