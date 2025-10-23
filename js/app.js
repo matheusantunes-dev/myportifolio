@@ -1,4 +1,4 @@
-/* Accessible Tabs + i18n toggle PT/EN — auto */
+/* i18n PT/EN — traduz TUDO que aparece no HTML, sem digitar nada */
 const $  = (sel, ctx=document) => ctx.querySelector(sel);
 const $$ = (sel, ctx=document) => Array.from(ctx.querySelectorAll(sel));
 
@@ -38,6 +38,7 @@ const i18n = {
     footer: "© " + new Date().getFullYear() + " Matheus Antunes. Todos os direitos reservados.",
     langBtn: "EN",
     ariaLang: "Mudar idioma",
+    docTitle: "Matheus Antunes — Portfólio",
   },
   en: {
     role: "Accounting Assistant • Front-End/ Full Stack Developer",
@@ -74,85 +75,192 @@ const i18n = {
     footer: "© " + new Date().getFullYear() + " Matheus Antunes. All rights reserved.",
     langBtn: "PT",
     ariaLang: "Change language",
+    docTitle: "Matheus Antunes — Portfolio",
   }
 };
 
 const state = {
-  lang: localStorage.getItem("lang")
-        || (navigator.language && navigator.language.startsWith("pt") ? "pt" : "en")
+  lang:
+    localStorage.getItem("lang") ||
+    (navigator.language && navigator.language.startsWith("pt") ? "pt" : "en")
 };
 
-function renderBadges(list){
-  const c = $("#about-badges");
-  if (!c) return;
-  c.innerHTML = "";
-  list.forEach(txt => {
-    const b = document.createElement("span");
-    b.className = "badge";
-    b.textContent = txt;
-    c.appendChild(b);
+/* --- constrói dicionário a partir do i18n (pares PT<->EN) --- */
+const maps = (() => {
+  const pairs = [];
+  const collect = (a, b) => {
+    if (typeof a === "string" && typeof b === "string") {
+      pairs.push([a, b]);
+      return;
+    }
+    if (Array.isArray(a) && Array.isArray(b)) {
+      const len = Math.min(a.length, b.length);
+      for (let i = 0; i < len; i++) collect(a[i], b[i]);
+      return;
+    }
+    if (a && b && typeof a === "object" && typeof b === "object") {
+      for (const k of Object.keys(a)) if (k in b) collect(a[k], b[k]);
+    }
+  };
+  collect(i18n.pt, i18n.en);
+
+  // elimina duplicados mantendo o maior primeiro
+  const uniq = (arr) => {
+    const set = new Set();
+    const out = [];
+    arr.sort((x, y) => y[0].length - x[0].length).forEach(([from, to]) => {
+      const k = from + "→" + to;
+      if (!set.has(k)) {
+        set.add(k);
+        out.push([from, to]);
+      }
+    });
+    return out;
+  };
+
+  const cleanPairs = uniq(pairs);
+  const mapPTtoEN = new Map(cleanPairs);
+  const mapENtoPT = new Map(cleanPairs.map(([pt, en]) => [en, pt]));
+  const fromPT = Array.from(mapPTtoEN.keys()).sort((a, b) => b.length - a.length);
+  const fromEN = Array.from(mapENtoPT.keys()).sort((a, b) => b.length - a.length);
+  return { mapPTtoEN, mapENtoPT, fromPT, fromEN };
+})();
+
+const safely = (fn) => { try { fn(); } catch (_) {} };
+
+/* substitui texto usando o dicionário em TODAS as ocorrências */
+function replaceUsingMap(text, toLang) {
+  if (!text) return text;
+  const { mapPTtoEN, mapENtoPT, fromPT, fromEN } = maps;
+  const list = toLang === "en" ? fromPT : fromEN;
+  const map  = toLang === "en" ? mapPTtoEN : mapENtoPT;
+  let out = text;
+  for (const from of list) {
+    const to = map.get(from);
+    if (!to || from === to) continue;
+    out = out.split(from).join(to);
+  }
+  return out;
+}
+
+/* traduz todos os nós de texto visíveis no DOM */
+function translateTextNodes(toLang) {
+  const walker = document.createTreeWalker(
+    document.body,
+    NodeFilter.SHOW_TEXT,
+    {
+      acceptNode(node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const p = node.parentElement;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    }
+  );
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach((n) => {
+    const newVal = replaceUsingMap(n.nodeValue, toLang);
+    if (newVal !== n.nodeValue) n.nodeValue = newVal;
   });
 }
 
+/* traduz atributos comuns que aparecem na UI */
+function translateAttributes(toLang) {
+  const attrs = ["aria-label", "title", "alt", "placeholder"];
+  $$("*").forEach((el) => {
+    attrs.forEach((a) => {
+      const val = el.getAttribute(a);
+      if (!val) return;
+      const newVal = replaceUsingMap(val, toLang);
+      if (newVal !== val) el.setAttribute(a, newVal);
+    });
+  });
+  document.title = replaceUsingMap(document.title, toLang);
+}
+
+/* render controlado pelo i18n para IDs conhecidos, depois varre o resto */
 function applyLang() {
   const t = i18n[state.lang];
   document.documentElement.lang = state.lang;
 
-  $("#role").textContent = t.role;
-  $("#hero-title").textContent = t.heroTitle;
-  $("#hero-lead").textContent = t.heroLead;
+  const setText = (sel, val) => { const el = $(sel); if (el) el.textContent = val; };
 
-  $("#cta-cv").textContent = t.ctaCV;
+  safely(() => setText("#role", t.role));
+  safely(() => setText("#hero-title", t.heroTitle));
+  safely(() => setText("#hero-lead", t.heroLead));
+  safely(() => setText("#cta-cv", t.ctaCV));
+  safely(() => setText("#tab-about", t.tabAbout));
+  safely(() => setText("#tab-projects", t.tabProjects));
+  safely(() => setText("#tab-experience", t.tabExperience));
+  safely(() => setText("#tab-contact", t.tabContact));
+  safely(() => setText("#projects-header", t.projHeader));
+  safely(() => { const e=$("#proj1 .title"); if(e) e.textContent=t.proj1Title; });
+  safely(() => { const e=$("#proj1 .desc");  if(e) e.textContent=t.proj1Desc; });
+  safely(() => { const e=$("#proj2 .title"); if(e) e.textContent=t.proj2Title; });
+  safely(() => { const e=$("#proj2 .desc");  if(e) e.textContent=t.proj2Desc; });
+  safely(() => { const e=$("#proj3 .title"); if(e) e.textContent=t.proj3Title; });
+  safely(() => { const e=$("#proj3 .desc");  if(e) e.textContent=t.proj3Desc; });
+  safely(() => setText("#exp-header", t.expHeader));
 
-  $("#tab-about").textContent = t.tabAbout;
-  $("#tab-projects").textContent = t.tabProjects;
-  $("#tab-experience").textContent = t.tabExperience;
-  $("#tab-contact").textContent = t.tabContact;
-
-  $("#projects-header").textContent = t.projHeader;
-  $("#proj1 .title").textContent = t.proj1Title;
-  $("#proj1 .desc").textContent = t.proj1Desc;
-  $("#proj2 .title").textContent = t.proj2Title;
-  $("#proj2 .desc").textContent = t.proj2Desc;
-  $("#proj3 .title").textContent = t.proj3Title;
-  $("#proj3 .desc").textContent = t.proj3Desc;
-
-  $$(".link-code").forEach(a => a.textContent = t.linkCode);
-  $$(".link-demo").forEach(a => a.textContent = t.linkDemo);
-
-  $("#exp-header").textContent = t.expHeader;
-
-  const expList = $("#exp-list");
-  expList.innerHTML = "";
-  t.expList.forEach(([k,v]) => {
-    const row = document.createElement("div");
-    row.className = "kv";
-    row.innerHTML = `<div class="k">${k}</div><div class="v">${v}</div>`;
-    expList.appendChild(row);
+  // expList
+  safely(() => {
+    const expList = $("#exp-list");
+    if (expList) {
+      expList.innerHTML = "";
+      t.expList.forEach(([k, v]) => {
+        const row = document.createElement("div");
+        row.className = "kv";
+        row.innerHTML = `<div class="k">${k}</div><div class="v">${v}</div>`;
+        expList.appendChild(row);
+      });
+    }
   });
 
-  $("#about-body").textContent = t.aboutBody;
-  renderBadges(t.aboutBadges);
+  safely(() => setText("#about-body", t.aboutBody));
 
-  $("#contact-header").textContent = t.contactHeader;
-  $("#contact-lead").textContent = t.contactLead;
-  $("#btn-email").textContent = t.contactBtnEmail;
-  $("#btn-github").textContent = t.contactBtnGithub;
-  $("#btn-linkedin").textContent = t.contactBtnLinkedin;
+  // badges
+  safely(() => {
+    const c = $("#about-badges");
+    if (c) {
+      c.innerHTML = "";
+      t.aboutBadges.forEach(txt => {
+        const b = document.createElement("span");
+        b.className = "badge";
+        b.textContent = txt;
+        c.appendChild(b);
+      });
+    }
+  });
 
-  const langBtn = $("#lang-btn");
-  langBtn.textContent = t.langBtn;
-  langBtn.setAttribute("aria-label", t.ariaLang);
+  safely(() => setText("#contact-header", t.contactHeader));
+  safely(() => setText("#contact-lead", t.contactLead));
+  safely(() => setText("#btn-email", t.contactBtnEmail));
+  safely(() => setText("#btn-github", t.contactBtnGithub));
+  safely(() => setText("#btn-linkedin", t.contactBtnLinkedin));
 
-  $("#footer").textContent = t.footer;
+  safely(() => {
+    $$(".link-code").forEach(a => a.textContent = t.linkCode);
+    $$(".link-demo").forEach(a => a.textContent = t.linkDemo);
+  });
+
+  safely(() => {
+    const langBtn = $("#lang-btn");
+    if (langBtn) {
+      langBtn.textContent = t.langBtn;
+      langBtn.setAttribute("aria-label", t.ariaLang);
+    }
+  });
+
+  safely(() => { const f=$("#footer"); if(f) f.textContent = t.footer; });
+  safely(() => { document.title = t.docTitle; });
+
+  // Agora traduz QUALQUER outro texto que esteja aparecendo
+  translateTextNodes(state.lang);
+  translateAttributes(state.lang);
 }
 
-function toggleLang() {
-  state.lang = state.lang === "pt" ? "en" : "pt";
-  localStorage.setItem("lang", state.lang);
-  applyLang();
-}
-
+/* tabs acessíveis */
 function setupTabs(){
   const tabs = $$(".tab");
   const panels = $$(".tabpanel");
@@ -163,13 +271,21 @@ function setupTabs(){
       tab.setAttribute("aria-selected", "true");
       panels.forEach(p => p.classList.remove("active"));
       $("#"+id).classList.add("active");
+      // garante que o painel aberto também esteja no idioma atual
+      applyLang();
     });
   });
-  $("#tab-about").click();
+  $("#tab-about")?.click();
+}
+
+function toggleLang() {
+  state.lang = state.lang === "pt" ? "en" : "pt";
+  localStorage.setItem("lang", state.lang);
+  applyLang();
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  $("#lang-btn").addEventListener("click", toggleLang);
+  $("#lang-btn")?.addEventListener("click", toggleLang);
   setupTabs();
   applyLang();
 });
