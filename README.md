@@ -19,77 +19,77 @@ Desenvolvedor Web com 3 anos de experiência prática (desde 2022) em desenvolvi
 
 Experiência Profissional
 
-Desenvolvedor Web Freelancer2022 – Atual
+• Desenvolvedor Web Freelancer2022 – Atual
 
-Desenvolvimento de aplicações web completas utilizando HTML, CSS, JavaScript, Node.js e PHP.
+• Desenvolvimento de aplicações web completas utilizando HTML, CSS, JavaScript, Node.js e PHP.
 
-Criação de interfaces responsivas com foco em usabilidade e boas práticas de layout.
+• Criação de interfaces responsivas com foco em usabilidade e boas práticas de layout.
 
-Desenvolvimento de funcionalidades back-end, integrações simples e persistência de dados.
+• Desenvolvimento de funcionalidades back-end, integrações simples e persistência de dados.
 
-Implementação de automações e scripts utilizando Python e Node.js.
+• Implementação de automações e scripts utilizando Python e Node.js.
 
-Modelagem e manipulação de dados em MySQL, SQLite e uso básico de PostgreSQL.
+• Modelagem e manipulação de dados em MySQL, SQLite e uso básico de PostgreSQL.
 
-Controle de versão com Git e GitHub, organização de código e versionamento de projetos.
+• Controle de versão com Git e GitHub, organização de código e versionamento de projetos.
 
-Contato direto com clientes, levantamento de requisitos e entrega de soluções funcionais.
+• Contato direto com clientes, levantamento de requisitos e entrega de soluções funcionais.
 
 Formação Acadêmica
 
-Bacharelado em Sistemas de InformaçãoInício: 2024 – Cursando
+• Bacharelado em Sistemas de InformaçãoInício: 2024 – Cursando
 
-Técnico em Informática – Instituto Gênesis2022 – 2023 (Concluído)
+• Técnico em Informática – Instituto Gênesis2022 – 2023 (Concluído)
 
 Projetos em Destaque
 
-Desenvolvimento de sites institucionais e sistemas web com HTML, CSS e JavaScript.
+• Desenvolvimento de sites institucionais e sistemas web com HTML, CSS e JavaScript.
 
-Criação de aplicações web com back-end em Node.js e PHP, incluindo operações CRUD.
+• Criação de aplicações web com back-end em Node.js e PHP, incluindo operações CRUD.
 
-Projetos com integração a banco de dados MySQL e SQLite.
+• Projetos com integração a banco de dados MySQL e SQLite.
 
-Automações e scripts para otimização de tarefas utilizando Python.
+• Automações e scripts para otimização de tarefas utilizando Python.
 
 (Projetos disponíveis no GitHub e Portfólio)
 
 Habilidades Técnicas
 
-HTML
+• HTML
 
-CSS
+• CSS
 
-JavaScript
+• JavaScript
 
-Node.js
+• Node.js
 
-PHP
+• PHP (básico)
 
-Python
+• Python
 
-SQL
+• SQL
 
-MySQL
+• MySQL
 
-SQLite
+• SQLite
 
-PostgreSQL (básico)
+• PostgreSQL (básico)
 
-Git
+• Git
 
-GitHub
+• GitHub
 
-Figma
+• Figma
 
 Idiomas
 
-Inglês: Intermediário (em evolução)
+• Inglês: Intermediário (em evolução)
 
-Espanhol: Intermediário (em evolução)
+• Espanhol: Intermediário (em evolução)
 
 Informações Adicionais
 
-Facilidade de aprendizado de novos frameworks e tecnologias web.
+• Facilidade de aprendizado de novos frameworks e tecnologias web.
 
-Interesse contínuo em boas práticas de desenvolvimento, organização de código e evolução profissional.
+• Interesse contínuo em boas práticas de desenvolvimento, organização de código e evolução profissional.
 
