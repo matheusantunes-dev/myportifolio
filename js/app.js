@@ -4,7 +4,7 @@ const $$ = (sel, ctx=document) => Array.from(ctx.querySelectorAll(sel));
 
 const i18n = {
   pt: {
-    role: "Auxiliar Fiscal Contábil • Programador Front-End/ Full Stack",
+    role: "Auxiliar Fiscal Contábil • Programador Front-End/ Back-End",
     heroTitle: "Matheus Reis",
     heroLead: "Desenvolvedor focado em soluções simples, seguras e eficientes. UX/UI, responsividade e código limpo.",
     ctaProjects: "Ver Projetos",
@@ -25,7 +25,7 @@ const i18n = {
     linkCode: "Código",
     linkDemo: "Demo",
     expHeader: "Perfil e detalhes",
-    expIntro: "Desenvolvedor Web com foco em Front-End e 3 anos de experiência prática em programação e automação. Proficiente em HTML, CSS, JavaScript, Python e Node.js, com sólida base em UI responsiva e experiência do usuário (UX). Conhecimentos em bancos de dados MySQL e SQLite, com atuação em projetos que envolveram automação de processos, integração com APIs e desenvolvimento de bots para WhatsApp. Atualmente, venho me aprofundando em back-end e arquitetura de sistemas, buscando fortalecer minha atuação como desenvolvedor full stack. Comprometido com entregas eficazes, seguras e escaláveis, com foco em aprendizado contínuo, evolução técnica e soluções que gerem valor real ao usuário final.",
+    expIntro: "Desenvolvedor Web com foco em Front-End e 3 anos de experiência prática em programação e automação. Proficiente em HTML, CSS, JavaScript, Python e Node.js, com sólida base em UI responsiva e experiência do usuário (UX). Conhecimentos em bancos de dados MySQL e SQLite, com atuação em projetos que envolveram automação de processos, integração com APIs e desenvolvimento de bots para WhatsApp. Atualmente, venho me aprofundando em back-end e arquitetura de sistemas, buscando fortalecer minha atuação como desenvolvedor Web. Comprometido com entregas eficazes, seguras e escaláveis, com foco em aprendizado contínuo, evolução técnica e soluções que gerem valor real ao usuário final.",
     expList: [
       ["Formação","Autodidata em desenvolvimento, com atuação em fiscal/contábil"],
       ["Habilidades-chave","Front-end, automações, integrações, UX/UI, testes"],
