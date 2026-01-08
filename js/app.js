@@ -5,7 +5,7 @@ const $$ = (sel, ctx=document) => Array.from(ctx.querySelectorAll(sel));
 const i18n = {
   pt: {
     role: "Desenvolvedor Web Front-End/ Back-End",
-    heroTitle: "Matheus Reis",
+    heroTitle: "Matheus Antunes Reis",
     heroLead: "Desenvolvedor focado em soluções simples, seguras e eficientes. UX/UI, responsividade e código limpo.",
     ctaProjects: "Ver Projetos",
     ctaCV: "Baixar CV",
@@ -43,7 +43,7 @@ const i18n = {
   },
   en: {
     role: "Web Developer Front-End/ Back-End",
-    heroTitle: "Matheus Reis",
+    heroTitle: "Matheus Antunes Reis",
     heroLead: "Developer focused on simple, secure, and efficient solutions. UX/UI, responsive design, and clean code.",
     ctaProjects: "View Projects",
     ctaCV: "Download CV",
