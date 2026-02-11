@@ -78,7 +78,7 @@ Bacharelado em Sistemas de Informação
 - Node.js (Intermediário);
 - Python (Intermediário).
 
-##Banco de Dados
+## Banco de Dados
 - MySQL (Básico);
 - PostgreSQL (Básico);
 - SQLite (Básico);
