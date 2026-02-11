@@ -7,19 +7,20 @@
 📧 matheusantunesreis6@gmail.com  
 
 🔗 [Portfólio](https://portifoliomatheusmr.netlify.app/)  
-🔗 [LinkedIn](https://www.linkedin.com/in/matheus-antunes-reis-0b0a13267/)
+🔗 [LinkedIn](https://www.linkedin.com/in/mathusantunes-dev)
 
 ---
 
 ## 🧑‍💻 Resumo Profissional
 
-Desenvolvedor Web Júnior, com experiência prática desde 2022 no desenvolvimento de aplicações e soluções web voltadas para problemas reais de negócio. Atua na criação de sistemas, sites e automações, abrangendo tanto o Front-end quanto o Back-end, com foco em código organizado, boas práticas e usabilidade.
-
-Possui vivência em projetos freelance e acadêmicos, incluindo desenvolvimento de aplicações completas, automações com Node.js e Python, integração com bancos de dados e criação de interfaces responsivas.
-
-Participou do projeto acadêmico **PROCONSVATE** (Programa de Conscientização de Vidas Aquáticas e Terrestres), contribuindo no desenvolvimento do site institucional.
-
-Experiência anterior na área fiscal contábil, trazendo visão analítica, responsabilidade com dados e entendimento de processos empresariais, contribuindo para soluções alinhadas às necessidades do negócio.
+Desenvolvedor Web Júnior com experiência prática desde 2022 na criação de aplicações web, automações
+e soluções digitais voltadas para problemas reais de negócio. Atua tanto no desenvolvimento Front-end
+quanto Back-end, utilizando JavaScript, Node.js e bancos de dados relacionais.
+Possui experiência em projetos freelance, desenvolvimento de ferramentas web, automações em Node.js e
+utilitários em Python. Participou de projeto acadêmico com desenvolvimento completo de site institucional.
+Experiência anterior na área fiscal-contábil, agregando visão analítica, atenção a detalhes e entendimento
+de processos empresariais, contribuindo para a criação de soluções mais alinhadas às necessidades do
+negócio.
 
 ---
 
@@ -28,13 +29,17 @@ Experiência anterior na área fiscal contábil, trazendo visão analítica, res
 ### Desenvolvedor Web Freelancer  
 **2022 - Atual**
 
-- Desenvolvimento de web games e ferramentas utilitárias, como conversores de números de telefone para WhatsApp  
-- Criação de sites para afiliados de empresas de e-commerce  
-- Desenvolvimento de automações utilizando Node.js  
-- Criação de utilitários em Python, incluindo:
-  - Downloaders de músicas e vídeos do YouTube  
-  - Calculadoras específicas para demandas de empresas de médio porte  
-- Participação no projeto acadêmico **PROCONSVATE**, com desenvolvimento do site utilizando HTML, CSS e JavaScript  
+- Desenvolvimento de aplicações web e web games utilizando HTML, CSS e JavaScript.
+- Criação de ferramenta para conversão automática de números telefônicos para padrão
+  WhatsApp, facilitando campanhas comerciais e reduzindo erros manuais.
+- Desenvolvimento de sites para afiliados de e-commerce com foco em performance e
+  usabilidade.
+- Criação de automações com Node.js para otimização de processos internos em empresa
+  de médio porte.
+- Desenvolvimento de utilitários em Python, incluindo scripts para cálculos específicos
+  sob demanda empresarial.
+- Integração com bancos de dados relacionais em projetos back-end.
+
 
 ---
 
@@ -54,7 +59,7 @@ Curso Técnico em Informática
 Bacharelado em Sistemas de Informação
 
 - Disciplinas relevantes em andamento  
-- Projetos acadêmicos  
+- Projetos acadêmicos  (PROCONSVATE)
 - Tecnologias estudadas  
 - Fundamentos de desenvolvimento de sistemas  
 
@@ -62,15 +67,28 @@ Bacharelado em Sistemas de Informação
 
 ## 🛠️ Habilidades Técnicas
 
-- **HTML** – Intermediário  
-- **CSS** – Intermediário  
-- **JavaScript** – Intermediário  
-- **Node.js** – Intermediário  
-- **PHP** – Básico  
-- **Python** – Básico  
-- **Banco de Dados**: SQL, MySQL, SQLite, PostgreSQL – Básico  
-- **Git & GitHub** – Intermediário  
-- **Figma** – Intermediário  
+## Front-end
+- HTML5(Intermediário);
+- JavaScript(Intermediário);
+- CSS3(Intermediário);
+- Tailwind CSS (Básico);
+- React (Intermediário).
+
+## Back-End
+- Node.js (Intermediário);
+- Python (Intermediário).
+
+##Banco de Dados
+- MySQL (Básico);
+- PostgreSQL (Básico);
+- SQLite (Básico);
+- SQL (Básico);
+
+## Ferramentas
+- Git (Intermediário);
+- GitHub (Intermediário);
+- Figma (Intermediário);
+
 
 ---
 
