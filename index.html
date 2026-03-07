@@ -1,17 +1,172 @@
-<!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfólio Profissional | Product & Frontend</title>
-    <meta
-      name="description"
-      content="Portfólio profissional com cases de produto digital, front-end engineering e experiências de impacto em negócios."
-    />
-    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+diff --git a/index.html b/index.html
+index a8ee683cdb1bbfe8941fc7a7394506a12e103b02..ab11bd79dc976451a49eb69bdf93f51789c7e6b3 100644
+--- a/index.html
++++ b/index.html
+@@ -1,146 +1,24 @@
+ <!doctype html>
+ <html lang="pt-BR">
+-<head>
+-  <meta charset="utf-8">
+-  <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>Matheus Antunes Reis — Portfólio</title>
+-  <meta name="description" content="Portfólio profissional de Matheus Antunes Reis, desenvolvedor front-end.">
+-  <link rel="icon" href="assets/favicon.svg">
+-  <link rel="preconnect" href="https://fonts.googleapis.com">
+-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+-  <link rel="stylesheet" href="css/styles.css">
+-</head>
+-<body>
+-  <div class="bg-glow" aria-hidden="true"></div>
+-
+-  <header class="topbar">
+-    <a href="#inicio" class="brand">MAR</a>
+-    <nav>
+-      <a href="#sobre">Sobre</a>
+-      <a href="#experiencia">Experiência</a>
+-      <a href="#projetos">Projetos</a>
+-      <a href="#contato">Contato</a>
+-    </nav>
+-    <a class="btn" href="assets/cv.pdf" download>Baixar currículo</a>
+-  </header>
+-
+-  <main class="layout" id="inicio">
+-    <section class="hero card">
+-      <img class="avatar" src="assets/images/1767433366591.jpg" alt="Foto de Matheus Antunes Reis">
+-      <div>
+-        <p class="kicker">Desenvolvedor Front-End</p>
+-        <h1>Matheus Antunes Reis</h1>
+-        <p class="lead">Desde 2022 construindo aplicações web e automações para problemas reais, com foco em performance, acessibilidade e experiência do usuário.</p>
+-
+-        <div class="meta-row">
+-          <span>📧 matheusantunesreis6@gmail.com</span>
+-          <span>📱 +55 38 98806-4942</span>
+-          <span>📍 Brasília de Minas, MG</span>
+-        </div>
+-
+-        <div class="links">
+-          <a href="https://linkedin.com/in/matheusantunes-dev" target="_blank" rel="noopener">LinkedIn</a>
+-          <a href="https://github.com/Matheusantunes-dev" target="_blank" rel="noopener">GitHub</a>
+-        </div>
+-      </div>
+-    </section>
+-
+-    <section class="grid-2" id="sobre">
+-      <article class="card">
+-        <h2>Resumo profissional</h2>
+-        <p>Desenvolvedor Front-End com domínio em React, TypeScript, HTML5, CSS3 e APIs REST. Experiência prática em construção de interfaces responsivas, automação com Python e entregas com deploy em Vercel/Netlify.</p>
+-        <p>Atuação combinando visão técnica e de negócio, com histórico em processos fiscais e melhorias operacionais.</p>
+-      </article>
+-
+-      <article class="card">
+-        <h2>Habilidades</h2>
+-        <div class="chips">
+-          <span>HTML5</span><span>CSS3</span><span>JavaScript (ES6+)</span><span>React</span><span>TypeScript</span>
+-          <span>Python</span><span>SQL</span><span>Git</span><span>GitHub</span><span>Figma</span>
+-          <span>Vercel</span><span>Netlify</span><span>APIs REST</span>
+-        </div>
+-      </article>
+-    </section>
+-
+-    <section class="card" id="experiencia">
+-      <h2>Experiência profissional</h2>
+-
+-      <div class="timeline-item">
+-        <div>
+-          <h3>Auxiliar Fiscal</h3>
+-          <p class="sub">Loja Quatro Estações</p>
+-          <ul>
+-            <li>Gestão de NF-e, despesas e cadastros fiscais com suporte ao Sintegra.</li>
+-            <li>Desenvolvimento de calculadora fiscal e automações em Python, reduzindo erros (~50%) e tempo de processamento (~60%).</li>
+-          </ul>
+-        </div>
+-        <p class="periodo">02/2023 — Atual</p>
+-      </div>
+-
+-      <div class="timeline-item">
+-        <div>
+-          <h3>Desenvolvedor Web</h3>
+-          <p class="sub">Projetos Independentes</p>
+-          <ul>
+-            <li>Criação de 5 aplicações web com React e JavaScript, integrando APIs REST.</li>
+-            <li>Componentização, boas práticas de UI/UX e deploy em Vercel/Netlify.</li>
+-          </ul>
+-        </div>
+-        <p class="periodo">2022 — Atual</p>
+-      </div>
+-    </section>
+-
+-    <section class="grid-2" id="projetos">
+-      <article class="card project">
+-        <h3>WhatsZ Link Converter</h3>
+-        <p>Ferramenta para converter números em links diretos para abrir conversa no WhatsApp.</p>
+-        <div class="project-actions">
+-          <a href="https://github.com/Matheusantunes-dev/WHATSZLINKCONVERTER" target="_blank" rel="noopener">Código</a>
+-          <a href="https://numeroparalinkzap.netlify.app/" target="_blank" rel="noopener">Demo</a>
+-        </div>
+-      </article>
+-
+-      <article class="card project">
+-        <h3>Genius — Jogo de Memória</h3>
+-        <p>Versão web responsiva do jogo Genius, com foco em lógica, interação e acessibilidade.</p>
+-        <div class="project-actions">
+-          <a href="https://github.com/Matheusantunes-dev/GENIUS-SITE" target="_blank" rel="noopener">Código</a>
+-          <a href="https://geniusprofissional.netlify.app/" target="_blank" rel="noopener">Demo</a>
+-        </div>
+-      </article>
+-    </section>
+-
+-    <section class="grid-2">
+-      <article class="card">
+-        <h2>Educação</h2>
+-        <div class="edu-item">
+-          <h3>Técnico em Informática</h3>
+-          <p class="sub">Instituto Gênesis</p>
+-          <p class="periodo">Abr 2022 — Dez 2023</p>
+-        </div>
+-        <div class="edu-item">
+-          <h3>Bacharelado em Sistemas de Informação</h3>
+-          <p class="sub">Faculdade Uninter</p>
+-          <p class="periodo">Fev 2024 — Atual</p>
+-        </div>
+-      </article>
+-
+-      <article class="card" id="contato">
+-        <h2>Idiomas & contato</h2>
+-        <p><strong>Inglês:</strong> Básico</p>
+-        <p><strong>Espanhol:</strong> Básico</p>
+-        <hr>
+-        <p>Aberto a oportunidades em Front-End e projetos freelance.</p>
+-        <a class="btn full" href="mailto:matheusantunesreis6@gmail.com">Enviar e-mail</a>
+-      </article>
+-    </section>
+-  </main>
+-
+-  <footer>
+-    <p>© <span id="year"></span> Matheus Antunes Reis.</p>
+-  </footer>
+-
+-  <script src="js/app.js"></script>
+-</body>
++  <head>
++    <meta charset="UTF-8" />
++    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
++    <title>Portfólio Profissional | Product & Frontend</title>
++    <meta
++      name="description"
++      content="Portfólio profissional com cases de produto digital, front-end engineering e experiências de impacto em negócios."
++    />
++    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
++    <link rel="stylesheet" href="/src/styles.css" />
++  </head>
++  <body>
++    <div id="root"></div>
++
++    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
++    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
++    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
++
++    <script type="text/babel" data-presets="typescript,react" src="/src/App.tsx"></script>
++    <script type="text/babel" data-presets="typescript,react" src="/src/main.tsx"></script>
++  </body>
+ </html>
