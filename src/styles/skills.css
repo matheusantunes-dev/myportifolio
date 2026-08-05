@@ -1,0 +1,34 @@
+/* ========================= */
+/* SKILLS */
+/* ========================= */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+}
+
+.skill-group {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 1.3rem;
+}
+
+.skill-group h3 {
+  margin: 0 0 0.9rem;
+  font-size: 1rem;
+  color: #aab6ff;
+}
+
+@media (min-width: 640px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

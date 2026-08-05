@@ -1,0 +1,41 @@
+/* ========================= */
+/* SEÇÕES */
+/* ========================= */
+
+.section {
+  padding: 3.5rem 0;
+}
+
+h2 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  margin-bottom: 1.5rem;
+}
+
+.section h2:not(:first-child) {
+  margin-top: 2.5rem;
+}
+
+.lead {
+  max-width: 60ch;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ========================= */
+/* GRIDS */
+/* ========================= */
+
+.grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.cols-2 {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
