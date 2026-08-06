@@ -2,48 +2,48 @@ import type { ExperienceItem } from "../types/data";
 
 export const experience: ExperienceItem[] = [
   {
-    role: "Estagiário de Desenvolvimento de Software",
-    company: "Loja Quatro Estações",
+    role: "Desenvolvedor de Software Júnior",
+    company: "Projetos Independentes (FotoVitrine)",
     period: "maio de 2026 — atual",
     location: "Brasília de Minas, MG",
     summary:
-      "Desenvolvimento, validação e implantação do FotoVitrine, aplicativo Android voltado à otimização da produção de mídias comerciais para o varejo.",
+      "Desenvolvimento de software mobile e backend focado na aplicação FotoVitrine, aplicativo Android nativo voltado à otimização da produção de mídias comerciais para o varejo.",
     highlights: [
-      "Desenvolvimento de fluxos de autenticação com Google Auth e controle de acesso via Supabase",
-      "Implementação de Row Level Security (RLS) para proteção e segregação de dados",
-      "Persistência local de configurações e dados utilizando AsyncStorage",
-      "Criação de câmera personalizada com captura de fotos, vídeos e boomerangs",
+      "Desenvolvimento de software mobile e backend focado na aplicação FotoVitrine (Android nativo com Kotlin)",
+      "Integração e gestão de backend usando Supabase (PostgreSQL), implementando políticas de segurança Row Level Security (RLS) e Google Auth",
+      "Manipulação e otimização de Câmera Nativa Android para captura e gerenciamento de mídias em alta performance",
+      "Fluxo de desenvolvimento baseado em Agentic Workflow (IA para auditoria e arquitetura) e Clean Code",
     ],
-    tech: ["Kotlin", "Android SDK", "Supabase", "Git", "GitHub"],
+    tech: ["Kotlin", "Android SDK", "Supabase", "PostgreSQL", "Git", "Agentic Workflow"],
   },
   {
-    role: "Auxiliar Fiscal",
+    role: "Desenvolvedor Frontend Web",
+    company: "Projetos Independentes",
+    period: "fevereiro de 2022 — maio de 2026",
+    location: "Brasília de Minas, MG",
+    summary:
+      "Desenvolvimento de aplicações web responsivas com foco em componentização, boas práticas e experiências de usuário claras.",
+    highlights: [
+      "Desenvolvimento de aplicações web responsivas utilizando React.js, JavaScript (ES6+) e TypeScript",
+      "Arquitetura baseada em componentização, reutilização de código e separação clara de responsabilidades",
+      "Consumo de APIs RESTful com tratamento de erros, manipulação de estado e integração com backend",
+      "Versionamento com Git/GitHub e deploy contínuo (Vercel/Netlify)",
+    ],
+    tech: ["React.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind", "REST API"],
+  },
+  {
+    role: "Auxiliar Fiscal / Desenvolvedor de Automações",
     company: "Loja Quatro Estações",
-    period: "fevereiro de 2023 — atual",
+    period: "fevereiro de 2023 — maio de 2026",
     location: "Brasília de Minas, MG",
     summary:
-      "Atuação com visão de melhoria de processos, organização de dados e eficiência operacional no setor fiscal.",
+      "Desenvolvimento de automações para rotinas fiscais com foco em eficiência operacional, aplicando tecnologia para resolver gargalos de negócio.",
     highlights: [
-      "Lançamento e conferência de NF-e, controle de despesas e atualização de cadastros em sistema interno",
-      "Suporte no envio de obrigações acessórias, como o Sintegra",
-      "Desenvolvimento de calculadora interna para padronização de cálculos fiscais, reduzindo erros operacionais",
-      "Criação de scripts e utilitários em Python/JavaScript para automação de tarefas repetitivas, reduzindo o tempo de execução em processos internos",
+      "Desenvolvimento de scripts em Python para automação de rotinas fiscais repetitivas, reduzindo em 60% o tempo de execução",
+      "Criação de calculadora interna personalizada para padronização de cálculos, reduzindo erros operacionais em 50%",
+      "Conferência de NF-e, controle de despesas e suporte na transmissão de obrigações acessórias (Sintegra)",
+      "Atuação com foco em eficiência operacional, aplicando tecnologia para resolver gargalos de negócio",
     ],
-    tech: ["Python", "JavaScript", "NF-e", "Sintegra"],
-  },
-  {
-    role: "Desenvolvedor Front-end Júnior",
-    company: "Freelancer / Projetos Independentes",
-    period: "fevereiro de 2022 — atual",
-    location: "Brasília de Minas, MG",
-    summary:
-      "Desenvolvimento de aplicações web responsivas com foco em usabilidade, organização visual e experiência do usuário.",
-    highlights: [
-      "Desenvolvimento de aplicações web responsivas com HTML, CSS, JavaScript, React.js e TypeScript",
-      "Consumo de APIs REST, tratamento de erros e manipulação de estados",
-      "Estruturação de projetos com componentização, separação de responsabilidades e versionamento com Git/GitHub",
-      "Deploy de aplicações em produção utilizando Vercel e Netlify",
-    ],
-    tech: ["React", "TypeScript", "JavaScript", "Git", "GitHub", "Vercel", "Netlify"],
+    tech: ["Python", "Lógica de Negócio", "Automação", "Análise de Dados"],
   },
 ];
