@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <p>
-          © {year} {profile.name}. Desenvolvedor Frontend / Mobile Júnior.
+          © {year} {profile.name}. Desenvolvedor de Software Júnior.
         </p>
         <div className="footer-links">
           <a href={profile.linkedin} target="_blank" rel="noreferrer">

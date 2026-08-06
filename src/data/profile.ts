@@ -2,8 +2,9 @@ import photo from "../../assets/images/profile.png";
 
 export const profile = {
   name: "Matheus Antunes Reis",
-  role: "Desenvolvedor Frontend / Mobile Júnior",
-  techLine: "React.js • TypeScript • Kotlin • Supabase • Android",
+  role: "Desenvolvedor de Software Júnior",
+  techLine:
+    "React.js • TypeScript • Kotlin • Supabase • Android • Backend • Java • Spring Boot",
   location: "Brasília de Minas, Minas Gerais, Brasil",
   photo,
   email: "matheusantunesreis6@gmail.com",
