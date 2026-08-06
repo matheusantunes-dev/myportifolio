@@ -34,7 +34,7 @@ export const experience: ExperienceItem[] = [
   {
     role: "Auxiliar Fiscal / Desenvolvedor de Automações",
     company: "Loja Quatro Estações",
-    period: "fevereiro de 2023 — maio de 2026",
+    period: "fevereiro de 2023 — atual",
     location: "Brasília de Minas, MG",
     summary:
       "Desenvolvimento de automações para rotinas fiscais com foco em eficiência operacional, aplicando tecnologia para resolver gargalos de negócio.",
