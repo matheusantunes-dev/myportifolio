@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { profile } from "../data/profile";
 
 const links = [
   { href: "#about", label: "Sobre" },
@@ -41,15 +40,6 @@ export function Navbar() {
               </a>
             </li>
           ))}
-          <li>
-            <a
-              className="btn btn-nav"
-              href={profile.cv}
-              download="Curriculo-Matheus-Antunes-Reis.pdf"
-            >
-              Currículo
-            </a>
-          </li>
         </ul>
       </nav>
     </header>

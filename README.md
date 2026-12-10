@@ -1,6 +1,6 @@
 # Portfólio Profissional — Matheus Antunes Reis
 
-Portfólio pessoal em **React 19 + TypeScript + Vite**, construído a partir do perfil profissional extraído do LinkedIn (Profile.pdf).
+Portfólio pessoal em **React 19 + TypeScript + Vite**, construído a partir do perfil profissional extraído do LinkedIn.
 
 ## Requisitos
 
@@ -26,10 +26,10 @@ Acesse: `http://localhost:5173`
 ## Estrutura
 
 ```
-├── public/              # favicon + currículo (Profile.pdf)
+├── public/              # favicon
 ├── src/
 │   ├── components/      # Navbar, Hero, About, Experience, Projects, Skills, Education, Contact, Footer
-│   ├── data/            # Conteúdo do currículo (tipado e centralizado)
+│   ├── data/            # Conteúdo do perfil (tipado e centralizado)
 │   ├── hooks/           # useReveal (animações on-scroll)
 │   ├── types/           # Interfaces e declarações de módulos
 │   ├── App.tsx          # Composição das seções

@@ -16,13 +16,6 @@ export function Footer() {
           <a href={profile.github} target="_blank" rel="noreferrer">
             GitHub
           </a>
-          <a
-            href={profile.cv}
-            download="Curriculo-Matheus-Antunes-Reis.pdf"
-            className="cv-topbar"
-          >
-            Currículo
-          </a>
         </div>
       </div>
     </footer>

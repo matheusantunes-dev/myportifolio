@@ -35,10 +35,6 @@
   color: var(--text);
 }
 
-.cv-topbar {
-  text-decoration: none;
-}
-
 @media (min-width: 640px) {
   .footer-inner {
     flex-direction: row;

@@ -47,14 +47,6 @@ export function Contact() {
           </div>
         ))}
       </div>
-
-      <a
-        className="btn primary"
-        href={profile.cv}
-        download="Curriculo-Matheus-Antunes-Reis.pdf"
-      >
-        Baixar currículo (PDF)
-      </a>
     </section>
   );
 }

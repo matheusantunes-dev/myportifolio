@@ -24,13 +24,6 @@ export function Hero() {
           <a className="btn primary" href="#projects">
             Ver projetos
           </a>
-          <a
-            className="btn ghost"
-            href={profile.cv}
-            download="Curriculo-Matheus-Antunes-Reis.pdf"
-          >
-            Baixar currículo
-          </a>
         </div>
       </div>
     </section>

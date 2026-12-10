@@ -14,7 +14,6 @@ export const profile = {
   linkedin: "https://linkedin.com/in/matheusantunes-dev",
   github: "https://github.com/matheusantunes-dev",
   portfolio: "https://portifolio-matheus-antunes.vercel.app/",
-  cv: "/Profile.pdf",
   summary:
     "Desenvolvedor de Software com foco em soluções Web e Mobile (React, TypeScript, Kotlin e Supabase). Estudei e trabalhei com uma visão analítica diferenciada: iniciei na área fiscal, onde automatizei processos repetitivos e reduzi erros operacionais, até migrar definitivamente para a tecnologia e atuar no desenvolvimento de produtos reais.",
   about: [

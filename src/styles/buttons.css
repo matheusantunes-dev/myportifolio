@@ -40,12 +40,3 @@
   transform: none;
   pointer-events: none;
 }
-
-.btn-nav {
-  margin-top: 0;
-  padding: 0.5rem 1rem;
-  font-size: 0.9rem;
-  text-decoration: none;
-  color: var(--text-muted);
-  border-radius: 0.6rem;
-}
