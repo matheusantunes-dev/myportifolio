@@ -1,4 +1,4 @@
-import photo from "../../assets/images/profile.png";
+import photo from "../../assets/images/profile.webp";
 
 export const profile = {
   name: "Matheus Antunes Reis",
@@ -13,7 +13,7 @@ export const profile = {
     "https://wa.me/553888064942?text=Ol%C3%A1!%20Gostaria%20de%20Informa%C3%A7%C3%B5es%20sobre%3A",
   linkedin: "https://linkedin.com/in/matheusantunes-dev",
   github: "https://github.com/matheusantunes-dev",
-  portfolio: "https://portifolio-matheus-antunes.vercel.app/",
+  portfolio: "https://portfolio-matheus-antunes.vercel.app/",
   summary:
     "Desenvolvedor de Software com foco em soluções Web e Mobile (React, TypeScript, Kotlin e Supabase). Estudei e trabalhei com uma visão analítica diferenciada: iniciei na área fiscal, onde automatizei processos repetitivos e reduzi erros operacionais, até migrar definitivamente para a tecnologia e atuar no desenvolvimento de produtos reais.",
   about: [

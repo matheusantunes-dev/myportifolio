@@ -2,7 +2,7 @@
 
 Portfólio pessoal de um **Desenvolvedor de Software Júnior**, estudante de Sistemas de Informação, com foco em desenvolvimento web, back-end e mobile.
 
-🔗 **Acesse:** [portifolio-matheus-antunes.vercel.app](https://portifolio-matheus-antunes.vercel.app/)
+🔗 **Acesse:** [portfolio-matheus-antunes.vercel.app](https://portfolio-matheus-antunes.vercel.app/)
 
 ![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
